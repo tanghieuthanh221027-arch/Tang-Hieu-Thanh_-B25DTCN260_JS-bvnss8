@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let students = ["Hiếu", "Đức", "An", "Nhung", "Dương"];
+        let scores = [5, 20, 25, 10, 15];
+
+        //forEach
+        students.forEach((value, index, arr) => {
+            console.log("Giá trị : ", value);
+            console.log("Chỉ số : ", index);
+            console.log("Mảng : ", arr);
+        })
+
+        //map
+        let newScore = scores.map(value => value * 2);
+        console.log(newScore);
+
+        //filter
+        let goodScore = scores.filter(value => value > 6);
+        console.log(goodScore);
+
+        //some & every
+        let check = scores.some(value => value < 0);
+        console.log(check);
+
+        let checkAll = scores.every(value => value > 0);
+        console.log(checkAll);
+
+        //find & findIndex
+        let findStudent = students.find(value => value === "Dương");
+        console.log(findStudent);
+
+        let findIndexStudent = students.findIndex(value => value === "Dương");
+        console.log(findIndexStudent);
+
+        //reduce
+        let totalScore = scores.reduce((acc, value, index, arr) => acc + value, 0);
+        console.log(totalScore);
+
+        //sort
+        scores.sort((a, b) => a - b);
+        console.log(scores);
+    </script>
+</body>
+</html>
